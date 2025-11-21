@@ -180,7 +180,6 @@
 	"torch.client.ModelLoaderMixin",
 	"vanillachanges.allowduplicatekeybindings.client.ControlsListWidgetKeyBindingEntryMixin",
 	"vanillachanges.allowduplicatekeybindings.client.GameOptionsMixin",
-	"vanillachanges.allowduplicatekeybindings.client.KeyBindingMixin",
 	"vanillachanges.coloredenchantmentnames.client.EnchantmentMixin",
 	"vanillachanges.coyotebite.MinecraftClientMixin",
 	"vanillachanges.disabledisallowedenchantments.client.integration.spectrum.TranslatableTextContentMixin",
